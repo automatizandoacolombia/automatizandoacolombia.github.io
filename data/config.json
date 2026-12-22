@@ -1,0 +1,33 @@
+{
+  "datos": {
+    "sheets_csv_url": ""
+  },
+  "marca": {
+    "nombre": "DARK STAR BRUTAL",
+    "slogan": "STREETWEAR & SNEAKERS EXCLUSIVOS",
+    "ciudad": "Bogotá, Colombia",
+    "logo": "img/logo.webp",
+    "whatsapp": "573001234567",
+    "instagram": "https://instagram.com/dark_star147",
+    "tiktok": ""
+  },
+  "tema": {
+    "skin": "brutal-drop",
+    "fondo_principal": "#09090B",
+    "fondo_tarjeta": "#141418",
+    "color_acento": "#E8FF00",
+    "texto_principal": "#F4F4F5",
+    "texto_secundario": "#A1A1AA"
+  },
+  "hero": {
+    "etiqueta": "DROP 2026 // ENVÍOS A TODO COLOMBIA",
+    "titulo_gigante": "DARK STAR BRUTAL",
+    "subtitulo": "Siluetas limitadas y streetwear de alto calibre. Pide directo a WhatsApp en 1 clic.",
+    "imagen_flotante": "img/hero-destacado.webp",
+    "texto_boton": "EXPLORAR CATÁLOGO"
+  },
+  "whatsapp_config": {
+    "saludo_inicial": "Hola DARK STAR BRUTAL, vengo desde el catálogo web y quiero confirmar disponibilidad de este pedido:",
+    "nota_envio": "Envíos contraentrega en Bogotá, Colombia y despachos a todo el país."
+  }
+}

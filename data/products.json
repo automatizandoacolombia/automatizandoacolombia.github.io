@@ -1,0 +1,128 @@
+[
+  {
+    "id": "SNK-001",
+    "nombre": "Nike NOCTA Hot Step II",
+    "categoria": "Tenis",
+    "precio": 320000,
+    "precio_anterior": 380000,
+    "badge": "DROP",
+    "disponible": true,
+    "tallas": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ],
+    "colores": [
+      "Total Orange",
+      "Triple Black"
+    ],
+    "imagen": "img/productos/prod-01.webp",
+    "descripcion": "Calidad G5 importada, caja original y detalles reflectivos."
+  },
+  {
+    "id": "SNK-002",
+    "nombre": "Air Jordan 4 Black Cat",
+    "categoria": "Tenis",
+    "precio": 340000,
+    "precio_anterior": 395000,
+    "badge": "TOP",
+    "disponible": true,
+    "tallas": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colores": [
+      "Triple Black"
+    ],
+    "imagen": "img/productos/prod-02.webp",
+    "descripcion": "Nubuck premium mate, malla lateral y acabados de colección."
+  },
+  {
+    "id": "SNK-003",
+    "nombre": "Nike Dunk Low Panda",
+    "categoria": "Tenis",
+    "precio": 280000,
+    "precio_anterior": null,
+    "badge": "NUEVO",
+    "disponible": true,
+    "tallas": [
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ],
+    "colores": [
+      "Black / White"
+    ],
+    "imagen": "img/productos/prod-03.webp",
+    "descripcion": "Cuero liso de alto tráfico, silueta clásica urbana."
+  },
+  {
+    "id": "SNK-004",
+    "nombre": "Adidas Campus 00s Dark",
+    "categoria": "Tenis",
+    "precio": 265000,
+    "precio_anterior": 310000,
+    "badge": "DROP",
+    "disponible": true,
+    "tallas": [
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "colores": [
+      "Core Black",
+      "Carbon"
+    ],
+    "imagen": "img/productos/prod-04.webp",
+    "descripcion": "Gamuza gruesa, cordones anchos skate y lengüeta acolchada."
+  },
+  {
+    "id": "ROP-005",
+    "nombre": "Hoodie Boxy Fit 450g",
+    "categoria": "Ropa Urbana",
+    "precio": 165000,
+    "precio_anterior": null,
+    "badge": "LIMITADO",
+    "disponible": true,
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colores": [
+      "Negro",
+      "Gris Carbón"
+    ],
+    "imagen": "img/productos/prod-05.webp",
+    "descripcion": "Algodón perchado grueso de 450g, corte boxy oversize."
+  },
+  {
+    "id": "CAP-006",
+    "nombre": "Gorra New Era 59FIFTY NY",
+    "categoria": "Gorras",
+    "precio": 110000,
+    "precio_anterior": null,
+    "badge": "AGOTADO",
+    "disponible": false,
+    "tallas": [
+      "7 1/8",
+      "7 1/4",
+      "7 3/8"
+    ],
+    "colores": [],
+    "imagen": "img/productos/prod-06.webp",
+    "descripcion": "Bordado en alto relieve, estructura rígida edición streetwear."
+  }
+]

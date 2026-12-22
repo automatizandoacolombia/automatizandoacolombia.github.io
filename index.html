@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DARK STAR BRUTAL — Catálogo Oficial</title>
+  <meta name="description" content="STREETWEAR &amp; SNEAKERS EXCLUSIVOS" />
+  <link rel="icon" href="img/logo.webp" />
+  <meta property="og:title" content="DARK STAR BRUTAL — Catálogo Oficial" />
+  <meta property="og:description" content="STREETWEAR &amp; SNEAKERS EXCLUSIVOS" />
+  <meta property="og:image" content="img/hero-destacado.webp" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Oswald:wght@500;700&family=Outfit:wght@500;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;600;700&family=Space+Grotesk:wght@400;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=1.2" />
+  <link rel="stylesheet" href="css/skins.css?v=1.2" />
+</head>
+<body>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <span id="preloader-brand" class="preloader-brand">CATÁLOGO</span>
+      <div class="preloader-bar">
+        <div class="preloader-progress"></div>
+      </div>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <img id="brand-logo" class="brand-logo hidden" alt="Logo" />
+        <span id="brand-name" class="brand-name">CARGANDO...</span>
+      </a>
+      <button id="cart-open-btn" class="cart-trigger" aria-label="Abrir carrito">
+        <span>PEDIDO</span>
+        <span id="cart-count" class="cart-badge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero" id="hero-section">
+    <div class="hero-bg-text" id="hero-giant-title" aria-hidden="true">DROP</div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span id="hero-tag" class="hero-tag">CATÁLOGO OFICIAL</span>
+        <h1 id="hero-title" class="hero-title">STREETWEAR</h1>
+        <p id="hero-subtitle" class="hero-subtitle"></p>
+        <div class="hero-actions">
+          <a href="#catalogo" id="hero-cta" class="btn-primary">EXPLORAR CATÁLOGO</a>
+          <span id="hero-city" class="hero-city"></span>
+        </div>
+      </div>
+
+      <div class="hero-stage" id="hero-stage">
+        <div class="hero-glow"></div>
+        <div class="hero-scroll-wrap" id="hero-scroll-wrap">
+          <div class="hero-float-wrap">
+            <img id="hero-img" class="hero-float-img" alt="Producto destacado" loading="eager" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-track" id="marquee-track">
+      <span>DROP 2026 // ENVÍOS A TODO COLOMBIA // PEDIDO DIRECTO A WHATSAPP // SILUETAS LIMITADAS // </span>
+      <span>DROP 2026 // ENVÍOS A TODO COLOMBIA // PEDIDO DIRECTO A WHATSAPP // SILUETAS LIMITADAS // </span>
+    </div>
+  </div>
+
+  <section class="editorial-block">
+    <div class="container editorial-inner">
+      <span id="editorial-kicker" class="editorial-kicker">MANIFIESTO // EDICIÓN LIMITADA</span>
+      <p id="editorial-statement" class="editorial-statement"></p>
+    </div>
+  </section>
+
+  <main id="catalogo" class="container catalog-section">
+    <div class="controls-bar">
+      <div class="tech-live-badge" aria-hidden="true"><span class="tech-live-dot"></span><span>EN LÍNEA // STOCK VERIFICADO</span></div>
+      <div class="search-wrap">
+        <input type="search" id="search-input" class="search-input" placeholder="Buscar tenis, gorras, hoodies..." autocomplete="off" />
+      </div>
+      <div id="category-filters" class="category-filters" role="tablist"></div>
+    </div>
+
+    <div id="catalog-status" class="catalog-status hidden"></div>
+    <section id="products-grid" class="products-grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer-massive">
+    <!-- 1. brutal-drop: Cierre Bloque Masivo Neo-Brutal -->
+    <div class="container footer-variant footer-brutal">
+      <div class="footer-top-meta">
+        <span class="footer-kicker">CONTACTO DIRECTO // WHATSAPP</span>
+        <div id="social-links" class="social-links"></div>
+      </div>
+      <a id="footer-wa-cta" class="footer-wa-cta" href="#catalogo">PEDIR POR WHATSAPP ↗</a>
+      <div class="footer-bottom-meta">
+        <strong id="footer-brand"></strong>
+        <p id="footer-note" class="footer-note"></p>
+      </div>
+    </div>
+
+    <!-- 2. studio-split: Cierre Editorial Boutique -->
+    <div class="container footer-variant footer-editorial">
+      <div class="footer-ed-col">
+        <strong class="footer-ed-brand js-footer-brand"></strong>
+        <p class="footer-note js-footer-note"></p>
+      </div>
+      <div class="footer-ed-col footer-ed-right">
+        <a class="footer-ed-wa js-footer-wa" href="#catalogo">Atención personalizada vía WhatsApp →</a>
+        <div class="social-links js-social-links"></div>
+      </div>
+    </div>
+
+    <!-- 3. compact-grid: Cierre Consola Técnica en 3 Módulos -->
+    <div class="container footer-variant footer-tech">
+      <div class="footer-tech-grid">
+        <div class="footer-tech-cell">
+          <strong class="js-footer-brand"></strong>
+          <span class="tech-live-badge"><span class="tech-live-dot"></span><span>ONLINE // ENVÍOS COLOMBIA</span></span>
+        </div>
+        <div class="footer-tech-cell">
+          <p class="footer-note js-footer-note"></p>
+          <div class="social-links js-social-links"></div>
+        </div>
+        <div class="footer-tech-cell footer-tech-cta-cell">
+          <a class="footer-tech-btn js-footer-wa" href="#catalogo">[ INICIAR PEDIDO WHATSAPP -&gt; ]</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. contrast-editorial: Cierre Tarjeta Flotante Estilo Apple -->
+    <div class="container footer-variant footer-apple">
+      <div class="footer-apple-card">
+        <div class="footer-apple-glow" aria-hidden="true"></div>
+        <h2 class="footer-apple-title">¿Listo para tu próximo par?</h2>
+        <p class="footer-apple-sub js-footer-note"></p>
+        <a class="btn-primary footer-apple-btn js-footer-wa" href="#catalogo">Hablar por WhatsApp</a>
+      </div>
+      <div class="footer-apple-legal">
+        <strong class="js-footer-brand"></strong>
+        <div class="social-links js-social-links"></div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="quickview-overlay" class="qv-overlay hidden" aria-hidden="true">
+    <div id="quickview-modal" class="qv-modal" role="dialog" aria-modal="true" aria-labelledby="qv-title">
+      <div id="qv-bg-text" class="qv-bg-text" aria-hidden="true"></div>
+      <button id="qv-close-btn" class="icon-btn qv-close" aria-label="Cerrar vista rápida">&times;</button>
+      <div class="qv-grid">
+        <div class="qv-media">
+          <img id="qv-img" class="qv-img" alt="" />
+        </div>
+        <div class="qv-body">
+          <span id="qv-cat" class="card-cat"></span>
+          <h2 id="qv-title" class="qv-title"></h2>
+          <div id="qv-price-row" class="price-row"></div>
+          <p id="qv-desc" class="qv-desc"></p>
+          <div id="qv-variants" class="qv-variants"></div>
+          <button id="qv-add-btn" class="btn-primary btn-full">AGREGAR AL PEDIDO</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="cart-overlay" class="cart-overlay hidden"></div>
+  <aside id="cart-drawer" class="cart-drawer" aria-hidden="true">
+    <div class="cart-header">
+      <h2>TU PEDIDO</h2>
+      <button id="cart-close-btn" class="icon-btn" aria-label="Cerrar">&times;</button>
+    </div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total estimado</span>
+        <strong id="cart-total">$0 COP</strong>
+      </div>
+      <button id="whatsapp-checkout-btn" class="btn-primary btn-full">ENVIAR PEDIDO A WHATSAPP</button>
+      <button id="cart-clear-btn" class="btn-ghost btn-full">Vaciar pedido</button>
+    </div>
+  </aside>
+
+  <button id="wa-float-btn" class="wa-float-btn hidden" type="button" aria-label="Consultar por WhatsApp">WhatsApp</button>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="js/app.js?v=1.2" defer></script>
+</body>
+</html>

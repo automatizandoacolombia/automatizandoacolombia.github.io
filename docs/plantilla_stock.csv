@@ -1,0 +1,7 @@
+id,nombre,categoria,precio,precio_anterior,badge,disponible,tallas,colores,imagen,descripcion
+SNK-001,Nike NOCTA Hot Step II,Tenis,320000,380000,DROP,SI,38|39|40|41|42,Total Orange|Triple Black,img/productos/prod-01.webp,"Calidad G5 importada, caja original y detalles reflectivos."
+SNK-002,Air Jordan 4 Black Cat,Tenis,340000,395000,TOP,SI,38|39|40|41|42|43,Triple Black,img/productos/prod-02.webp,"Nubuck premium mate, malla lateral y acabados de colección."
+SNK-003,Nike Dunk Low Panda,Tenis,280000,,NUEVO,SI,37|38|39|40|41|42,Black / White,img/productos/prod-03.webp,"Cuero liso de alto tráfico, silueta clásica urbana."
+SNK-004,Adidas Campus 00s Dark,Tenis,265000,310000,DROP,SI,37|38|39|40|41,Core Black|Carbon,img/productos/prod-04.webp,"Gamuza gruesa, cordones anchos skate y lengüeta acolchada."
+ROP-005,Hoodie Boxy Fit 450g,Ropa Urbana,165000,,LIMITADO,SI,S|M|L|XL,Negro|Gris Carbón,img/productos/prod-05.webp,"Algodón perchado grueso de 450g, corte boxy oversize."
+CAP-006,Gorra New Era 59FIFTY NY,Gorras,110000,,AGOTADO,NO,7 1/8|7 1/4|7 3/8,,img/productos/prod-06.webp,"Bordado en alto relieve, estructura rígida edición streetwear."
